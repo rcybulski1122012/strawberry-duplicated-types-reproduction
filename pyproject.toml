@@ -1,0 +1,35 @@
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "bug-reproduction"
+version = "0.1.0"
+description = "Bug reproduction"
+authors = []
+readme = "README.md"
+requires-python = "<4.0,>=3.12.8"
+
+
+[tool.poetry.dependencies]
+python = "<4.0,>=3.12.8"
+Django = "^5.1.2"
+strawberry-graphql = {extras = ["asgi", "cli"], version = "^0.291.3"}
+strawberry-graphql-django = "^0.63.0"
+psycopg2 = "^2.9.10"
+django-extensions = "^3.2.3"
+django-cors-headers = "^4.6.0"
+channels = "^4.2.0"
+uvicorn = {extras = ["standard"], version = "^0.32.0"}
+dj-database-url = "^2.3.0"
+whitenoise = "^6.8.2"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.14.1"
+mypy = "^1.18.2"
+pytest = "^8.4.2"
+pytest-django = "^4.11.1"
+django-stubs = "^5.2.7"
+
+[tool.poetry.group.dev]
+optional = true

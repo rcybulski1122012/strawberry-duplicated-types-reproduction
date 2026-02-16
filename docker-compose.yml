@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:17.5
+    volumes:
+      - ./.postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: bug_reproduction
+      POSTGRES_USER: bug_reproduction
+      POSTGRES_PASSWORD: bug_reproduction
+    ports:
+      - "5432:5432"
